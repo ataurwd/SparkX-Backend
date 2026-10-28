@@ -1,13 +1,13 @@
 {
   "name": "sparkx-backend",
   "version": "1.0.0",
-  "description": "SparkX HR & Company Management SaaS — Enterprise Multi-Tenant Backend API",
+  "description": "SparkX HR & Company Management SaaS \u2014 Enterprise Multi-Tenant Backend API",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "postinstall": "tsc",
-    "start": "node dist/server.js",
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts"
+    "start": "node init && node dist/server.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts"
   },
   "dependencies": {
     "@types/bcryptjs": "^2.4.6",
